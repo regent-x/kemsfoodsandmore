@@ -1,0 +1,9 @@
+.topbar {
+  background-color: var(--yellow);
+  color: var(--brown);
+  text-align: center;
+  padding: 0.5rem 0;
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 0.9rem;
+}

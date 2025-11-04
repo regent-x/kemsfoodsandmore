@@ -1,0 +1,8 @@
+.featured-row{display:flex;gap:1rem;overflow-x:auto;padding:1rem 0}
+.featured-item{min-width:200px;flex:0 0 auto}
+.featured-row::-webkit-scrollbar{height:8px}
+.featured-row::-webkit-scrollbar-thumb{background:#e0c8b0;border-radius:10px}
+@media(min-width:980px){
+  .featured-row{overflow-x:visible;display:grid;grid-template-columns:repeat(4,1fr)}
+  .featured-item{min-width:auto}
+}

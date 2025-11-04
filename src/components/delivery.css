@@ -1,0 +1,2 @@
+.info-row{display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+.info-card{flex:1;min-width:180px;padding:1rem;text-align:center}

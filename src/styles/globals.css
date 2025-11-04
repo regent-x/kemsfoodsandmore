@@ -1,0 +1,90 @@
+:root{
+  /* colors from moodboard */
+  --green: #3a5a40;       /* nav / primary */
+  --terracotta: #d64c0e;  /* CTA / accents */
+  --gold: #e1a700;        /* promo strip */
+  --brown: #4a2c12;       /* footer */
+  --cream: #faf0e6;       /* page bg */
+  --card-bg: #f6e9de;     /* light card */
+  --muted: #6b5a4a;
+  --shadow: 0 6px 18px rgba(34,34,34,0.08);
+
+  /* sizing */
+  --container: 1200px;
+  --radius: 10px;
+  --gap: 1rem;
+  --page-padding: 1rem;
+}
+
+/* Base */
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{
+  margin:0;
+  font-family: "EB Garamond", serif;
+  background: var(--cream);
+  color: var(--brown);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* utility container */
+.container{
+  max-width:var(--container);
+  margin:0 auto;
+  padding: 0 1rem;
+}
+
+/* Poppins for headings + buttons */
+h1,h2,h3,h4,button{
+  font-family: "Poppins", sans-serif;
+  color: #3a3a3a;
+  margin:0;
+}
+
+/* Heading scale */
+h1{font-size:2.4rem;line-height:1.05}
+h2{font-size:1.6rem}
+p{font-family:"EB Garamond", serif; color:var(--muted); line-height:1.6}
+
+/* Buttons */
+.btn {
+  display:inline-block;
+  padding:0.65rem 1rem;
+  border-radius:8px;
+  border:none;
+  cursor:pointer;
+  font-weight:600;
+  transition:transform .12s ease, box-shadow .12s;
+}
+.btn-primary{
+  background:var(--terracotta);
+  color:white;
+}
+.btn-ghost{
+  background:transparent;
+  color:var(--green);
+  border:1px solid rgba(58,90,64,0.12);
+}
+.btn:active{transform:translateY(1px)}
+
+/* small cards */
+.card{
+  background: white;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding:1rem;
+}
+
+/* responsive grid helpers */
+.row{display:flex;flex-wrap:wrap;gap:var(--gap)}
+.col{flex:1 1 0;min-width:0}
+
+/* breakpoints (mobile-first) */
+@media (min-width:640px){
+  h1{font-size:3rem}
+}
+@media (min-width:980px){
+  .container{padding:0 2rem}
+  h1{font-size:3.6rem}
+}

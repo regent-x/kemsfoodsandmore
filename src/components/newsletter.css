@@ -1,0 +1,72 @@
+.newsletter {
+  background-color: var(--green); /* deep leafy green */
+  color: var(--cream);
+  padding: 3rem 1rem;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.newsletter-container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.newsletter h2 {
+  font-size: 1.6rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.4;
+  font-weight: 600;
+  color: var(--cream);
+}
+
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.newsletter-form input[type="email"] {
+  padding: 0.8rem 1rem;
+  width: 70%;
+  max-width: 400px;
+  border-radius: 50px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  background-color: #fff;
+  color: #333;
+}
+
+.newsletter-form button {
+  background-color: var(--yellow); /* turmeric yellow */
+  color: var(--brown);
+  border: none;
+  border-radius: 50px;
+  padding: 0.8rem 1.6rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.newsletter-form button:hover {
+  background-color: var(--orange);
+  transform: scale(1.05);
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .newsletter h2 {
+    font-size: 1.2rem;
+  }
+
+  .newsletter-form input[type="email"] {
+    width: 100%;
+  }
+
+  .newsletter-form button {
+    width: 100%;
+  }
+}

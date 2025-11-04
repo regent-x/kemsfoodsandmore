@@ -1,0 +1,6 @@
+.test-row{display:flex;gap:1rem;overflow-x:auto;padding:1rem 0}
+.test-card{min-width:280px}
+@media(min-width:980px){
+  .test-row{display:grid;grid-template-columns:repeat(3,1fr)}
+  .test-card{min-width:auto}
+}
